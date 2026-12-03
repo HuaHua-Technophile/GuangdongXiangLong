@@ -5,24 +5,15 @@
       ref="swiperInside"
       :init="false"
       :loop="true"
-      :loopedSlides="1"
+      :looped-slides="1"
       :keyboard="false"
       :mousewheel="false"
       :allowTouchMove="false"
-      :autoplay-delay="3000"
+      :autoplay-delay="5000"
       :autoplay-disable-on-interaction="false"
-      :speed="8000"
+      :speed="1600"
       effect="creative"
-      :creativeEffect="{
-        prev: {
-          opacity: 0.8,
-          // scale: 1.2,
-        },
-        next: {
-          opacity: 0,
-          scale: 1.3,
-        },
-      }"
+      :creative-effect="creativeEffect"
       class="position-absolute w-100 h-100 swiper-liner"
       style="z-index: 1">
       <swiper-slide v-for="j in props.bg">
@@ -152,6 +143,12 @@
   import { onUnmounted, ref } from "vue";
 
   const swiperInside = ref<SwiperContainer>();
+
+  // 自定义元素只识别 kebab-case 属性，对象参数需序列化后传入，否则 creativeEffect 不生效
+  const creativeEffect = JSON.stringify({
+    prev: { opacity: 0 },
+    next: { opacity: 0, scale: 1.3 },
+  });
 
   const props = defineProps<{
     enTitle: string;
