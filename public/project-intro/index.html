@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>广东香龙香料 · 官网前端项目</title>
+  <meta name="description" content="广东香龙香料网站的早期前端项目介绍。查看真实栏目截图，了解 Vue 3 导航、滚动展示与 GitHub Pages 构建方式。">
+  <link rel="canonical" href="https://huahua-technophile.github.io/GuangdongXiangLong/project-intro/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="广东香龙香料 · 官网前端项目">
+  <meta property="og:description" content="从首页到八个内页，查看真实页面，了解这版前端如何组织栏目与内容。">
+  <meta property="og:url" content="https://huahua-technophile.github.io/GuangdongXiangLong/project-intro/">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:image" content="https://huahua-technophile.github.io/GuangdongXiangLong/project-intro/assets/banner.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="广东香龙香料官网前端的标题与食用香精栏目截图">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body id="top">
+  <a class="skip" href="#content">跳到正文</a>
+  <header class="header">
+    <div class="wrap topbar">
+      <a class="wordmark" href="#top" aria-label="广东香龙香料项目介绍，返回页首">
+        <img src="assets/project-logo.webp" alt="" width="36" height="36"> <span>香龙官网前端</span>
+      </a>
+      <nav aria-label="页内导航">
+        <a href="#screens">原站截图</a>
+        <a href="#code">工程实现</a>
+        <a href="https://github.com/HuaHua-Technophile/GuangdongXiangLong">GitHub</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content" tabindex="-1">
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-copy">
+          <div><p class="section-kicker">企业网站 · 早期前端项目</p><h1>广东香龙香料</h1></div>
+          <div class="hero-summary">
+            <p>一套多栏目企业网站。首页呈现整体形象，读者可沿固定导航继续查看企业文化、研发、品质管理和应用场景。</p>
+            <div class="actions">
+              <a class="button solid" href="https://huahua-technophile.github.io/GuangdongXiangLong/">访问该版网站</a>
+              <a class="button text" href="https://github.com/HuaHua-Technophile/GuangdongXiangLong/blob/main/README.md#本地开发">查看本地开发说明</a>
+            </div>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <a href="assets/food-flavoring.jpg" aria-label="打开食用香精栏目截图原图">
+            <img src="assets/food-flavoring.jpg" width="1440" height="900" fetchpriority="high" alt="该版网站食用香精栏目截图，顶部保留栏目导航，香料背景上并排显示英文标题与中文说明">
+          </a>
+          <figcaption>原站截图 · 食用香精栏目<span>点击查看大图</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section wrap" id="screens">
+      <div class="section-head"><div><p class="section-kicker">栏目与界面</p><h2>从研发到应用</h2></div><p>研发和应用页面共用顶部导航。进入不同的栏目后，标题、正文与通栏背景随内容变化。</p></div>
+      <div class="feature">
+        <figure>
+          <a href="assets/rd-system.jpg" aria-label="打开研发体系栏目截图原图"><img src="assets/rd-system.jpg" width="1440" height="900" loading="lazy" alt="该版网站研发体系栏目截图，左侧为英文栏目标题，右侧绿色面板为中文说明"></a>
+          <figcaption>原站截图 · 研发体系<span>点击查看大图</span></figcaption>
+        </figure>
+        <div class="directory">
+          <h3>查看原站栏目</h3>
+          <a href="https://huahua-technophile.github.io/GuangdongXiangLong/Corporate_Culture/">企业文化<span aria-hidden="true">↗</span></a>
+          <a href="https://huahua-technophile.github.io/GuangdongXiangLong/RD_System/">研发体系<span aria-hidden="true">↗</span></a>
+          <a href="https://huahua-technophile.github.io/GuangdongXiangLong/Quality_Management/">品质管理<span aria-hidden="true">↗</span></a>
+          <a href="https://huahua-technophile.github.io/GuangdongXiangLong/Green_Industrial_Park/">绿色产业园<span aria-hidden="true">↗</span></a>
+          <a href="https://huahua-technophile.github.io/GuangdongXiangLong/Food_Flavoring/">食用香精<span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="engineering" id="code">
+      <div class="wrap section">
+        <div class="section-head"><div><p class="section-kicker">Vue 3 · TypeScript · Vite</p><h2>从仓库里找到对应页面</h2></div><p>项目的导航、首页与滚动组件可以分别阅读。部署工作流单独处理 Pages 的项目路径与栏目直达。</p></div>
+        <div class="code-grid">
+          <article><h3>路由</h3><p>Vue Router 将首页和八个内页对应到独立的组件。线上可直接打开已发布的栏目地址。</p><a href="https://github.com/HuaHua-Technophile/GuangdongXiangLong/blob/main/src/router/router.ts">查看路由定义 <span aria-hidden="true">↗</span></a></article>
+          <article><h3>首页与滑动</h3><p>首页用独立视图组织展示内容。通栏与视差滑动由 Swiper 组件负责。</p><a href="https://github.com/HuaHua-Technophile/GuangdongXiangLong/blob/main/src/components/VerticalParallaxSwiper.vue">查看 Swiper 组件 <span aria-hidden="true">↗</span></a><br><a href="https://github.com/HuaHua-Technophile/GuangdongXiangLong/blob/main/src/view/Home1.vue">查看首页视图 <span aria-hidden="true">↗</span></a></article>
+          <article><h3>静态发布</h3><p>构建使用仓库名作为基础路径，并为栏目写入项目入口文件。此介绍页位于独立的静态目录。</p><a href="https://github.com/HuaHua-Technophile/GuangdongXiangLong/blob/main/.github/workflows/deploy-pages.yml">查看发布工作流 <span aria-hidden="true">↗</span></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap outro">
+      <div><p class="section-kicker">两个仓库</p><h2>两版各自保留什么</h2><p>两个前端仓库分别创建于 2024 年 5 月和 7 月。此页记录较早创建的 <code>GuangdongXiangLong</code>，另一版在独立仓库，站点与导航各有实现。</p></div>
+      <div class="outro-links">
+        <a class="button solid" href="https://github.com/HuaHua-Technophile/GuangdongXiangLong">本仓库源码</a>
+        <a class="button outline" href="https://github.com/HuaHua-Technophile/GuangDongXiangLong2">另一版源码</a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <p>广东香龙香料官网 · 前端项目记录</p>
+    <a href="#top">返回页首 ↑</a>
+  </footer>
+</body>
+</html>
