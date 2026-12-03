@@ -1,52 +1,60 @@
-# 广东香龙香料网站前端 · 早期项目
+<a name="广东香龙香料网站前端--早期项目"></a>
 
-![广东香龙香料早期站点，食用香精页面与站点导航](docs/showcase/banner.jpg)
+# 香龙香料早期前端
 
-这个仓库保存广东香龙香料网站较早一版的前端。首页用纵向滑动串起集团简介和内容入口。从导航进入研发体系、品质管理、园区或产品栏目，可以直接查看该主题的图文。
+[![广东香龙香料早期站点横幅，右侧是食用香精栏目与顶部导航](docs/showcase/banner.jpg)](https://huahua-technophile.github.io/GuangdongXiangLong/project-intro/)
 
-[查看前端案例](https://huahua-technophile.github.io/GuangdongXiangLong/project-intro/) · [打开该版站点](https://huahua-technophile.github.io/GuangdongXiangLong/) · [查看另一版前端源码](https://github.com/HuaHua-Technophile/GuangDongXiangLong2)
+**广东香龙香料早期网站使用纵向分屏。** 首页从集团简介开始。进入具体栏目后，沿页面向下就能读完该主题的图文。
+
+[🌐 早期站点](https://huahua-technophile.github.io/GuangdongXiangLong/) · [🖼️ 栏目截图](#页面预览)
+
+[🛠️ 本地开发](#本地开发) · [项目案例](https://huahua-technophile.github.io/GuangdongXiangLong/project-intro/) · [新版源码](https://github.com/HuaHua-Technophile/GuangDongXiangLong2)
 
 ## 页面预览
 
-<p>
-  <a href="https://huahua-technophile.github.io/GuangdongXiangLong/Food_Flavoring/"><img src="docs/showcase/food-flavoring.jpg" alt="食用香精栏目首屏与导航" width="360"></a>
-  <a href="https://huahua-technophile.github.io/GuangdongXiangLong/RD_System/"><img src="docs/showcase/rd-system.jpg" alt="研发体系栏目首屏与导航" width="360"></a>
-</p>
+### 食用香精
 
-两张截图均来自该项目发布在 GitHub Pages 的实际页面。点击截图可进入对应栏目。
+[![实际发布的食用香精页面，上方是栏目导航，右侧是产品介绍文字](docs/showcase/food-flavoring.jpg)](https://huahua-technophile.github.io/GuangdongXiangLong/Food_Flavoring/)
 
-## 从哪里读源码
+到产品栏目看分屏中图片与文字如何一起出现。
 
-- [路由](src/router/router.ts)列出首页和八个栏目。集团简介是首页，企业文化、研发体系、品质管理、绿色产园、产权专利、食用香精、烟用香精和营销网络各自有独立路径。
-- [首页](src/view/Home1.vue)使用纵向视差容器，内部还有单独切换背景的内容屏。
-- [纵向视差组件](src/components/VerticalParallaxSwiper.vue)封装 Swiper，处理分屏、进度条和键盘输入。研发栏目也复用这套容器，并用[实拍轮播组件](src/components/LiveShotSwiper.vue)展示图集。
-- [静态资源](public/images/)和[样式](src/style/)存放站点原有图片与全局样式。独立案例页放在 `public/project-intro/`。
+### 研发体系
+
+[![实际发布的研发体系页面，展示栏目首屏与导航](docs/showcase/rd-system.jpg)](https://huahua-technophile.github.io/GuangdongXiangLong/RD_System/)
+
+研发栏目沿用同一种分屏方式，并有现场图片轮播。两张截图都来自已发布页面，可以点图进入对应栏目。
 
 ## 按一次真实的浏览顺序看
 
-1. 从[首页](https://huahua-technophile.github.io/GuangdongXiangLong/)打开导航，看看企业介绍、生产体系和产品入口怎样共用同一套栏目结构。
-2. 打开[食品香精](https://huahua-technophile.github.io/GuangdongXiangLong/Food_Flavoring/)，沿页面向下浏览，留意每屏图片和文字如何切换。
-3. 换到[研发体系](https://huahua-technophile.github.io/GuangdongXiangLong/RD_System/)复看。两栏复用页面切换机制，研发栏目额外使用现场图片轮播。
+1. 从[首页](https://huahua-technophile.github.io/GuangdongXiangLong/)打开导航，确认集团简介、研发体系和产品入口都能到达。
+2. 进入[食用香精](https://huahua-technophile.github.io/GuangdongXiangLong/Food_Flavoring/)，向下经过两屏，再点导航回到首页。留意分屏时图文和进度提示是否一致。
+3. 打开[研发体系](https://huahua-technophile.github.io/GuangdongXiangLong/RD_System/)。找到现场图集，切换一次图片，再用浏览器重新打开这个栏目的地址。
 
-维护时可以先在本地选一个栏目，只改一处文字或一张图。重新打开栏目，核对本地资源加载和滚动切换，再点击导航回主页。提交后还要在 GitHub Pages 的仓库子路径下验证直接打开该栏目。
+🧪 **改版时先用一个栏目作样本。** 在本地仅改一处栏目文字或图片，完成上面三个动作。若只在发布后打不开栏目，先检查仓库子路径和 Pages 是否生成了该入口。
 
-| 想改什么 | 先查哪一层 |
+## 从哪里读源码
+
+| 想改的地方 | 从这里开始 |
 | --- | --- |
-| 栏目名称、地址或能否直接打开 | [路由](src/router/router.ts)与 [Pages 发布流程](.github/workflows/deploy-pages.yml) |
-| 图片、文字与滚动次序 | 从路由找到对应栏目，再检查[原图目录](public/images/)及栏目对轮播组件的传参 |
-| 多个栏目共同的排版 | 先检查[公共样式](src/style/)和[滚动组件](src/components/VerticalParallaxSwiper.vue)，同时回归食品香精和研发体系 |
+| 导航、页面路径和栏目顺序 | [路由定义](src/router/router.ts) |
+| 首页的纵向分屏和背景切换 | [首页组件](src/view/Home1.vue) |
+| 每屏布局、进度提示和键盘按键 | [纵向视差组件](src/components/VerticalParallaxSwiper.vue) |
+| 研发现场图集 | [实拍轮播组件](src/components/LiveShotSwiper.vue) |
+| 公共样式和原图 | [样式](src/style/) · [站点图片](public/images/) |
+
+路由包含集团简介首页，以及企业文化、研发体系、品质管理、绿色产园、产权专利、食用香精、烟用香精和营销网络八个栏目。站点原图与独立案例页分别位于 `public/images/` 和 `public/project-intro/`。
 
 ## 本地开发
 
-准备支持 Vite 7 的 Node.js（20.19+ 的 20.x 版本，或 22.12+）和 pnpm 9。克隆仓库，在根目录运行：
+准备 Git、pnpm 9 和支持 Vite 7 的 Node.js。可用 Node.js 20.19 或更高的 20.x 版本，也可用 22.12 或更高版本。
 
-```sh
+~~~sh
 git clone https://github.com/HuaHua-Technophile/GuangdongXiangLong.git
 cd GuangdongXiangLong
 pnpm install --no-frozen-lockfile
 pnpm dev
-```
+~~~
 
-打开 Vite 在终端给出的地址。项目的 `pnpm build` 会先运行 `vue-tsc`，再进行 Vite 构建。现有 [Pages 工作流](.github/workflows/deploy-pages.yml)直接执行 Vite 构建，为仓库子路径处理资源地址，并给八个栏目生成直接访问所需的入口。
+打开 Vite 输出的地址。提交之前运行 `pnpm build`，会先进行 Vue 类型检查，再生成静态文件。现有 [Pages 工作流](.github/workflows/deploy-pages.yml) 直接执行 Vite 构建，并为仓库子路径与八个栏目生成直达入口。
 
-这两个前端仓库分别创建于 2024 年 5 月和 7 月，各自部署。此处记录较早创建、使用纵向分屏的项目。
+> 两个广东香龙香料前端分别创建于 2024 年 5 月和 7 月，各自部署。本仓库记录较早的纵向分屏版本。
