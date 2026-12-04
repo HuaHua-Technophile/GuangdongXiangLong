@@ -1,30 +1,52 @@
 <a name="广东香龙香料网站前端--早期项目"></a>
 
-# 香龙香料早期前端
+<a name="香龙香料早期前端"></a>
 
-[![广东香龙香料早期站点横幅，右侧是食用香精栏目与顶部导航](docs/showcase/banner.jpg)](https://huahua-technophile.github.io/GuangdongXiangLong/project-intro/)
+# 🌿 香龙香料早期前端
 
-**广东香龙香料早期网站使用纵向分屏。** 首页从集团简介开始。进入具体栏目后，沿页面向下就能读完该主题的图文。
+<p align="center">
+  <a href="#页面预览">
+    <img src="docs/showcase/readme-overview-v3.jpg" alt="广东香龙香料早期站点的实拍对照：左为食用香精，右为研发体系，各示一条浏览路径。" width="960">
+  </a>
+</p>
 
-[🌐 早期站点](https://huahua-technophile.github.io/GuangdongXiangLong/) · [🖼️ 栏目截图](#页面预览)
+这个版本从集团简介进入八个栏目，靠全屏滚动串起产品与企业介绍。想读懂早期前端的排版，先对照**食用香精的逐屏图文**和**研发体系的现场轮播**。
 
-[🛠️ 本地开发](#本地开发) · [项目案例](https://huahua-technophile.github.io/GuangdongXiangLong/project-intro/) · [新版源码](https://github.com/HuaHua-Technophile/GuangDongXiangLong2)
+[**浏览早期站点**](https://huahua-technophile.github.io/GuangdongXiangLong/) · [两张原图](#页面预览)
 
-## 页面预览
+[项目说明](https://huahua-technophile.github.io/GuangdongXiangLong/project-intro/) · [本地开发](#本地开发) · [对照新版](https://github.com/HuaHua-Technophile/GuangDongXiangLong2)
+
+<sub>两幅实拍来自已发布的早期站点。点击封面可找到原图和对应页面。</sub>
+
+<a name="页面预览"></a>
+
+## 🖼️ 页面预览
 
 ### 食用香精
+
+**观察点**　从顶部菜单进入后，向下滚动会切换一个完整图文场景。
 
 [![实际发布的食用香精页面，上方是栏目导航，右侧是产品介绍文字](docs/showcase/food-flavoring.jpg)](https://huahua-technophile.github.io/GuangdongXiangLong/Food_Flavoring/)
 
 到产品栏目看分屏中图片与文字如何一起出现。
 
+[查看食用香精原图](docs/showcase/food-flavoring.jpg)
+
 ### 研发体系
+
+**观察点**　进入栏目后继续下滑，查看同一滚动布局中的研发现场轮播。
 
 [![实际发布的研发体系页面，展示栏目首屏与导航](docs/showcase/rd-system.jpg)](https://huahua-technophile.github.io/GuangdongXiangLong/RD_System/)
 
 研发栏目沿用同一种分屏方式，并有现场图片轮播。两张截图都来自已发布页面，可以点图进入对应栏目。
 
-## 按一次真实的浏览顺序看
+[查看研发体系原图](docs/showcase/rd-system.jpg)
+
+<a name="按一次真实的浏览顺序看"></a>
+
+## 🧭 按一次真实的浏览顺序看
+
+网页验收适合沿一条真实路径进行：**进入首页 → 从顶部菜单打开产品栏目 → 查看研发轮播。**
 
 1. 从[首页](https://huahua-technophile.github.io/GuangdongXiangLong/)打开导航，确认集团简介、研发体系和产品入口都能到达。
 2. 进入[食用香精](https://huahua-technophile.github.io/GuangdongXiangLong/Food_Flavoring/)，向下经过两屏，再点导航回到首页。留意分屏时图文和进度提示是否一致。
@@ -32,7 +54,9 @@
 
 🧪 **改版时先用一个栏目作样本。** 在本地仅改一处栏目文字或图片，完成上面三个动作。若只在发布后打不开栏目，先检查仓库子路径和 Pages 是否生成了该入口。
 
-## 从哪里读源码
+<a name="从哪里读源码"></a>
+
+## 🧩 从哪里读源码
 
 | 想改的地方 | 从这里开始 |
 | --- | --- |
@@ -44,7 +68,9 @@
 
 路由包含集团简介首页，以及企业文化、研发体系、品质管理、绿色产园、产权专利、食用香精、烟用香精和营销网络八个栏目。站点原图与独立案例页分别位于 `public/images/` 和 `public/project-intro/`。
 
-## 本地开发
+<a name="本地开发"></a>
+
+## 🛠️ 本地开发
 
 准备 Git、pnpm 9 和支持 Vite 7 的 Node.js。可用 Node.js 20.19 或更高的 20.x 版本，也可用 22.12 或更高版本。
 
