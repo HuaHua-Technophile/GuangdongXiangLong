@@ -1,6 +1,6 @@
 <p align="center">
   <a href="#页面预览">
-    <img src="docs/showcase/readme-overview-v3.jpg" alt="广东香龙香料早期站点的实拍对照：左为食用香精，右为研发体系，各示一条浏览路径。" width="960">
+    <img src="https://cdn.jsdelivr.net/gh/HuaHua-Technophile/GuangdongXiangLong@main/docs/showcase/readme-overview-v3.jpg" alt="广东香龙香料早期站点的实拍对照：左为食用香精，右为研发体系，各示一条浏览路径。" width="960">
   </a>
 </p>
 
