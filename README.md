@@ -12,10 +12,11 @@
   <a href="#guide-1"><img alt="早期站点" src="https://img.shields.io/badge/%E6%97%A9%E6%9C%9F%E7%AB%99%E7%82%B9-7250bd?style=flat-square"></a>
 </div>
 
-<table>
-<tr><td>
+<div align="center">
 
 这个版本从集团简介进入八个栏目，靠全屏滚动串起产品与企业介绍。想读懂早期前端的排版，先对照**食用香精的逐屏图文**和**研发体系的现场轮播**。
+
+</div>
 
 <div align="center">
 
@@ -23,10 +24,11 @@
 
 </div>
 
-</td></tr>
-</table>
+<div align="center">
 
 <sub>两幅实拍来自已发布的早期站点。点击封面可找到原图和对应页面。</sub>
+
+</div>
 
 <a name="页面预览"></a>
 
@@ -38,21 +40,37 @@
 
 **观察点**　从顶部菜单进入后，向下滚动会切换一个完整图文场景。
 
-[![实际发布的食用香精页面，上方是栏目导航，右侧是产品介绍文字](docs/showcase/food-flavoring.jpg)](https://huahua-technophile.github.io/GuangdongXiangLong/Food_Flavoring/)
+<div align="center">
+
+[![实际发布的食用香精页面，上方是栏目导航，右侧是产品介绍文字](https://cdn.jsdelivr.net/gh/HuaHua-Technophile/GuangdongXiangLong@main/docs/showcase/food-flavoring.jpg)](https://huahua-technophile.github.io/GuangdongXiangLong/Food_Flavoring/)
+
+</div>
 
 到产品栏目看分屏中图片与文字如何一起出现。
 
-[查看食用香精原图](docs/showcase/food-flavoring.jpg)
+<div align="center">
+
+[查看食用香精原图](https://cdn.jsdelivr.net/gh/HuaHua-Technophile/GuangdongXiangLong@main/docs/showcase/food-flavoring.jpg)
+
+</div>
 
 ### 研发体系
 
 **观察点**　进入栏目后继续下滑，查看同一滚动布局中的研发现场轮播。
 
-[![实际发布的研发体系页面，展示栏目首屏与导航](docs/showcase/rd-system.jpg)](https://huahua-technophile.github.io/GuangdongXiangLong/RD_System/)
+<div align="center">
+
+[![实际发布的研发体系页面，展示栏目首屏与导航](https://cdn.jsdelivr.net/gh/HuaHua-Technophile/GuangdongXiangLong@main/docs/showcase/rd-system.jpg)](https://huahua-technophile.github.io/GuangdongXiangLong/RD_System/)
+
+</div>
 
 研发栏目沿用同一种分屏方式，并有现场图片轮播。两张截图都来自已发布页面，可以点图进入对应栏目。
 
-[查看研发体系原图](docs/showcase/rd-system.jpg)
+<div align="center">
+
+[查看研发体系原图](https://cdn.jsdelivr.net/gh/HuaHua-Technophile/GuangdongXiangLong@main/docs/showcase/rd-system.jpg)
+
+</div>
 
 <a name="按一次真实的浏览顺序看"></a>
 
