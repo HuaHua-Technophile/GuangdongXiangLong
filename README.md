@@ -1,24 +1,36 @@
-<a name="广东香龙香料网站前端--早期项目"></a>
-
-<a name="香龙香料早期前端"></a>
-
-# 🌿 香龙早期站
-
 <p align="center">
   <a href="#页面预览">
     <img src="docs/showcase/readme-overview-v3.jpg" alt="广东香龙香料早期站点的实拍对照：左为食用香精，右为研发体系，各示一条浏览路径。" width="960">
   </a>
 </p>
 
+<h1 align="center"><a name="广东香龙香料网站前端--早期项目"></a><a name="香龙香料早期前端"></a><a name="-香龙早期站"></a>🌿 香龙早期站</h1>
+
+<div align="center">
+  <a href="#guide-4"><img alt="Vue" src="https://img.shields.io/badge/Vue-6252ac?style=flat-square"></a>
+  <a href="#guide-2"><img alt="全屏滚动" src="https://img.shields.io/badge/%E5%85%A8%E5%B1%8F%E6%BB%9A%E5%8A%A8-087c90?style=flat-square"></a>
+  <a href="#guide-1"><img alt="早期站点" src="https://img.shields.io/badge/%E6%97%A9%E6%9C%9F%E7%AB%99%E7%82%B9-7250bd?style=flat-square"></a>
+</div>
+
+<table>
+<tr><td>
+
 这个版本从集团简介进入八个栏目，靠全屏滚动串起产品与企业介绍。想读懂早期前端的排版，先对照**食用香精的逐屏图文**和**研发体系的现场轮播**。
 
-[**浏览早期站点**](https://huahua-technophile.github.io/GuangdongXiangLong/) · [两张原图](#页面预览)
+<div align="center">
 
-[项目说明](https://huahua-technophile.github.io/GuangdongXiangLong/project-intro/) · [本地开发](#本地开发) · [对照新版](https://github.com/HuaHua-Technophile/GuangDongXiangLong2)
+[**浏览早期站点**](https://huahua-technophile.github.io/GuangdongXiangLong/) · [两张原图](#页面预览)<br>[项目说明](https://huahua-technophile.github.io/GuangdongXiangLong/project-intro/) · [本地开发](#本地开发) · [对照新版](https://github.com/HuaHua-Technophile/GuangDongXiangLong2)
+
+</div>
+
+</td></tr>
+</table>
 
 <sub>两幅实拍来自已发布的早期站点。点击封面可找到原图和对应页面。</sub>
 
 <a name="页面预览"></a>
+
+<a name="guide-1"></a>
 
 ## 🖼️ 页面预览
 
@@ -43,6 +55,8 @@
 [查看研发体系原图](docs/showcase/rd-system.jpg)
 
 <a name="按一次真实的浏览顺序看"></a>
+
+<a name="guide-2"></a>
 
 ## 🧭 照着浏览顺序看
 
@@ -69,6 +83,8 @@
 路由包含集团简介首页，以及企业文化、研发体系、品质管理、绿色产园、产权专利、食用香精、烟用香精和营销网络八个栏目。站点原图与独立案例页分别位于 `public/images/` 和 `public/project-intro/`。
 
 <a name="本地开发"></a>
+
+<a name="guide-4"></a>
 
 ## 🛠️ 本地开发
 
